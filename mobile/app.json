@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Lottery Inventory",
+    "slug": "lottery-inventory",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1f3a5f"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.store.lotteryinventory",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera is used to scan lottery UPC barcodes and read printed ticket numbers via OCR.",
+        "NFCReaderUsageDescription": "Optional support for ticket validation hardware."
+      }
+    },
+    "android": {
+      "package": "com.store.lotteryinventory",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1f3a5f"
+      },
+      "permissions": ["CAMERA"],
+      "plugins": [
+        "expo-print",
+        "expo-sharing"
+      ]
+    },
+    "plugins": [
+      ["expo-camera", {
+        "cameraPermission": "Allow Lottery Inventory to use the camera to scan tickets."
+      }]
+    ],
+    "extra": {
+      "apiBaseUrl": "http://10.0.2.2:8000"
+    },
+    "sdkVersion": "51.0.0"
+  }
+}
